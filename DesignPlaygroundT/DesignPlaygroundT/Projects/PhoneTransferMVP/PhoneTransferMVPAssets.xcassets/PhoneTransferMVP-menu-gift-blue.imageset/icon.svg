@@ -1,0 +1,25 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="20" height="20.0039" viewBox="0 0 20 20.0039" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mask">
+<path id="Mask_2" fill-rule="evenodd" clip-rule="evenodd" d="M18 10.0039L10 18.0039L2 10.0039V0.00390625C7.33332 0.00390625 18 0 18 0V10.0039ZM7.05762 2.56641C6.75407 2.38162 6.37843 2.6551 6.46094 3.00098L7.26074 6.35449L4.64258 8.59668C4.37265 8.82809 4.51581 9.27107 4.87012 9.2998L8.30664 9.5752L9.63086 12.7578C9.7676 13.086 10.2324 13.086 10.3691 12.7578L11.6934 9.5752L15.1299 9.2998C15.4842 9.27113 15.6273 8.82811 15.3574 8.59668L12.7393 6.35449L13.54 3.00098C13.6224 2.65516 13.2459 2.38158 12.9424 2.56641L10 4.36426L7.05762 2.56641Z" fill="url(#paint0_linear_0_5)"/>
+<path id="Mask_3" d="M12.9416 2.56614C13.2452 2.38068 13.6218 2.65462 13.5392 3.00071L12.7394 6.35422L15.3576 8.59641C15.6278 8.82788 15.4837 9.2711 15.1291 9.29954L11.6935 9.57493L10.3693 12.7575C10.2327 13.086 9.76771 13.086 9.63104 12.7575L8.30682 9.57493L4.8703 9.29954C4.51579 9.27094 4.3726 8.82783 4.64276 8.59641L7.25994 6.35422L6.46014 3.00071C6.37773 2.65483 6.75426 2.38119 7.0578 2.56614L10.0002 4.36301L12.9416 2.56614Z" fill="url(#paint1_linear_0_5)"/>
+<g id="Mask_4" opacity="0.4">
+<path d="M2 10.0039L0 8.00391L2 6.21191V10.0039Z" fill="black"/>
+<path d="M20 8.00391L18 10.0039V6.19433L20 8.00391Z" fill="black"/>
+</g>
+<path id="Mask_5" opacity="0.6" d="M20 17.0051C20 18.662 18.6569 20.0039 17 20.0039H0V8.0039L10 18.0039L20 8.0039C20 10.5964 20 14.3819 20 17.0051Z" fill="url(#paint2_linear_0_5)"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_5" x1="10.8856" y1="4.20627" x2="10.8856" y2="14.9016" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0.8"/>
+<stop offset="1"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_5" x1="8.30287" y1="6.69208" x2="10.7138" y2="17.3904" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0.2"/>
+<stop offset="1" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_5" x1="10.6222" y1="20.0039" x2="9.91397" y2="8.04585" gradientUnits="userSpaceOnUse">
+<stop stop-opacity="0.6"/>
+<stop offset="1"/>
+</linearGradient>
+</defs>
+</svg>

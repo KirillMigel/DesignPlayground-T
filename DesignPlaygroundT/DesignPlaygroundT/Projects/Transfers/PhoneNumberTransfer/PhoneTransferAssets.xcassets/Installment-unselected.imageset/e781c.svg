@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="22" height="22" viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="cont">
+<mask id="stroke0_0_6312" fill="white">
+<path d="M11 22C17.0751 22 22 17.0751 22 11C22 4.92487 17.0751 0 11 0C4.92487 0 0 4.92487 0 11C0 17.0751 4.92487 22 11 22Z" fill-rule="evenodd" clip-rule="evenodd"/>
+</mask>
+<path id="Background" d="M11 22C17.0751 22 22 17.0751 22 11C22 4.92487 17.0751 0 11 0C4.92487 0 0 4.92487 0 11C0 17.0751 4.92487 22 11 22Z" stroke-width="2" stroke="#001024" stroke-opacity="0.22" mask="url(#stroke0_0_6312)"/>
+</g>
+</svg>
